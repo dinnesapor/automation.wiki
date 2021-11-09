@@ -1,4 +1,4 @@
-### Installation
+
 Please see the full installation instruction [here](https://selenium-python.readthedocs.io/installation.html)
 1. Install Python 3 using the MSI available in [python.org download page](https://www.python.org/downloads/).
 2. Start a command prompt using the cmd.exe program and run the pip command as given below to install selenium.
