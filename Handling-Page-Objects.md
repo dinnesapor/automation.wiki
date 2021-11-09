@@ -55,7 +55,7 @@ Callback structure details:
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 |selector | `css` <br /> `id` <br /> `class_name` <br /> `xpath` <br /> `link_text` | string(lowercase) | defined the element's attribute name | YES |
 |locator | E.g. my-class-name | string | should correspond to the value of the selector property| YES |
-|value | E.g. my-value | string | value to be assign to the selected element/field | YES |
+|value | E.g. my-value | string | value to be assign to the selected element/field | NO|
 |log_status | `True` <br /> `False` | boolean | print an event status in the terminal | NO |
 |time_delay | 1,2,3.. | integer | prevent from executing the event within the specified number of seconds | NO |
 
