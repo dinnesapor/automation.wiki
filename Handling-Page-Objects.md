@@ -1,4 +1,3 @@
-### Locate and input a value to specific html fields
 **1.Inputting value to a textbox and text area type fields in the page**
 ```` 
 self.baseEvent.set_text_value({
