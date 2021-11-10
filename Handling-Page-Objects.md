@@ -120,7 +120,7 @@ self.assertEvent.statement({
 ````
 | Property name | Values | Value type | Property Description | Required |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|operator | `equal` <br /> `not_equal` <br /> `true` <br /> `false` <br /> `is` <br /> `is_not` <br /> `is_not_none` <br /> `in` <br /> `not_in` <br /> `is_instance` <br /> `not_is_instance` <br /> `almost_equal` <br /> `not_almost_equal` <br /> `greater` <br /> `greater_equal` <br /> `less` <br /> `less_equal` <br /> `regex` <br /> `not_regex` <br /> `count_equal`  | string(lowercase) | specify the operator method to be perform<br /> Please see full documentation of [unittest asset method](https://docs.python.org/3/library/unittest.html) | YES |
+|operator | `equal` <br /> `not_equal` <br /> `true` <br /> `false` <br /> `is` <br /> `is_not` <br /> `is_not_none` <br /> `in` <br /> `not_in` <br /> `is_instance` <br /> `not_is_instance` <br /> `almost_equal` <br /> `not_almost_equal` <br /> `greater` <br /> `greater_equal` <br /> `less` <br /> `less_equal` <br /> `regex` <br /> `not_regex` <br /> `count_equal`  | string(lowercase) | specify the operator method to be perform<br /> Please see full documentation of [unittest assert methods](https://docs.python.org/3/library/unittest.html) | YES |
 |value | ["first value", "second value"] | array | values to be compare | YES |
 |message | `True` <br /> `False` | String | optional message to be shown in the terminal | NO |
 |raise_error | `True` <br /> `False` | Boolean | halt the testing when an assert error occur | NO |
