@@ -60,7 +60,27 @@ Callback structure details:
 |time_delay | 1,2,3.. | integer | prevent from executing the event within the specified number of seconds | NO |
 
 
-**4. Getting a inner text value from the specified element**
+
+**4. Hover an element/menu**
+```` 
+self.baseEvent.mouse_over_element({
+	"selector":"xpath",
+	"locator":"//*[@id='the_menu']/li[2]",
+	"log_status": True,
+	"time_delay": 1
+})
+```` 
+Callback structure details:
+
+| Property name | Values | Value type | Property Description | Required |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|selector | `name` <br /> `css` <br /> `id` <br /> `class_name` <br /> `xpath` <br /> `link_text` | string(lowercase) | defined the element's attribute name <br /> Please see element selector's documentation [here](https://selenium-python.readthedocs.io/locating-elements.html)| YES |
+|locator | E.g. my-class-name | string | should correspond to the value of the selector property| YES |
+|log_status | `True` <br /> `False` | boolean | print an event status in the terminal | NO |
+|time_delay | 1,2,3.. | integer | prevent from executing the event within the specified number of seconds | NO |
+
+
+**5. Getting a inner text value from the specified element**
 ````
 my_variable = pagElement.get_inner_text({
 	"selector":"name",
@@ -76,7 +96,7 @@ my_variable = pagElement.get_inner_text({
 |log_status | `True` <br /> `False` | boolean | print an event status in the terminal | NO |
 |time_delay | 1,2,3.. | integer | prevent from executing the event within the specified number of seconds | NO |
 
-**5. Getting an attribute value from the specified element**
+**6. Getting an attribute value from the specified element**
 ````
 my_variable = pagElement.get_inner_text({
 	"selector":"name",
@@ -94,7 +114,7 @@ my_variable = pagElement.get_inner_text({
 |log_status | `True` <br /> `False` | boolean | print an event status in the terminal | NO |
 |time_delay | 1,2,3.. | integer | prevent from executing the event within the specified number of seconds | NO |
 
-**6. Generate a screenshot from the current page**
+**7. Generate a screenshot from the current page**
 ````
 self.baseEvent.get_screenshot({
 	"path": "my_screen_shot_sub_folder",
@@ -109,7 +129,7 @@ self.baseEvent.get_screenshot({
 |log_status | `True` <br /> `False` | Boolean | print an event status in the terminal | NO |
 |time_delay | 1,2,3.. | integer | prevent from executing the event within the specified number of seconds | NO |
 
-**6. Execute assertion logic**
+**8. Execute assertion logic**
 ````
 self.assertEvent.statement({
 	"operator" : "equal",
