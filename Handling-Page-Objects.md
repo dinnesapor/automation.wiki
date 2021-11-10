@@ -13,7 +13,7 @@ Callback structure details:
 
 | Property name | Values | Value type | Property Description | Required |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|selector | `css` <br /> `id` <br /> `class_name` <br /> `xpath` <br /> `link_text` | string(lowercase) | defined the element's attribute name | YES |
+|selector | `name` <br /> `css` <br /> `id` <br /> `class_name` <br /> `xpath` <br /> `link_text` | string(lowercase) | defined the element's attribute name <br /> Please see element selector's documentation [here](https://selenium-python.readthedocs.io/locating-elements.html)| YES |
 |locator | E.g. my-class-name | string | should correspond to the value of the selector property| YES |
 |value | E.g. my-value | string | value to be assign to the selected element/field | YES |
 |log_status | `True` <br /> `False` | boolean | print an event status in the terminal | NO |
@@ -33,7 +33,7 @@ Callback structure details:
 
 | Property name | Values | Value type | Property Description | Required |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|selector | `css` <br /> `id` <br /> `class_name` <br /> `xpath` <br /> `link_text` | string(lowercase) | defined the element's attribute name | YES |
+|selector | `name` <br /> `css` <br /> `id` <br /> `class_name` <br /> `xpath` <br /> `link_text` | string(lowercase) | defined the element's attribute name <br /> Please see element selector's documentation [here](https://selenium-python.readthedocs.io/locating-elements.html)| YES |
 |locator | E.g. my-class-name | string | should correspond to the value of the selector property| YES |
 |log_status | `True` <br /> `False` | boolean | print an event status in the terminal | NO |
 |time_delay | 1,2,3.. | integer | prevent from executing the event within the specified number of seconds | NO |
@@ -53,7 +53,7 @@ Callback structure details:
 
 | Property name | Values | Value type | Property Description | Required |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|selector | `css` <br /> `id` <br /> `class_name` <br /> `xpath` <br /> `link_text` | string(lowercase) | defined the element's attribute name | YES |
+|selector | `name` <br /> `css` <br /> `id` <br /> `class_name` <br /> `xpath` <br /> `link_text` | string(lowercase) | defined the element's attribute name <br /> Please see element selector's documentation [here](https://selenium-python.readthedocs.io/locating-elements.html)| YES |
 |locator | E.g. my-class-name | string | should correspond to the value of the selector property| YES |
 |value | E.g. my-value | string | value to be assign to the selected element/field | NO|
 |log_status | `True` <br /> `False` | boolean | print an event status in the terminal | NO |
@@ -71,7 +71,7 @@ my_variable = pagElement.get_inner_text({
 ````
 | Property name | Values | Value type | Property Description | Required |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|selector | `css` <br /> `id` <br /> `class_name` <br /> `xpath` <br /> `link_text` | string(lowercase) | defined the element's attribute name | YES |
+|selector | `name` <br /> `css` <br /> `id` <br /> `class_name` <br /> `xpath` <br /> `link_text` | string(lowercase) | defined the element's attribute name <br /> Please see element selector's documentation [here](https://selenium-python.readthedocs.io/locating-elements.html)| YES |
 |locator | E.g. my-class-name | string | should correspond to the value of the selector property| YES |
 |log_status | `True` <br /> `False` | boolean | print an event status in the terminal | NO |
 |time_delay | 1,2,3.. | integer | prevent from executing the event within the specified number of seconds | NO |
@@ -88,7 +88,7 @@ my_variable = pagElement.get_inner_text({
 ````
 | Property name | Values | Value type | Property Description | Required |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-|selector | `css` <br /> `id` <br /> `class_name` <br /> `xpath` <br /> `link_text` | string(lowercase) | defined the element's attribute name | YES |
+|selector | `name` <br /> `css` <br /> `id` <br /> `class_name` <br /> `xpath` <br /> `link_text` | string(lowercase) | defined the element's attribute name <br /> Please see element selector's documentation [here](https://selenium-python.readthedocs.io/locating-elements.html)| YES |
 |locator | E.g. my-class-name | string | should correspond to the value of the selector property| YES |
 |attribute | https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes  | string | name of the target attribute | YES |
 |log_status | `True` <br /> `False` | boolean | print an event status in the terminal | NO |
